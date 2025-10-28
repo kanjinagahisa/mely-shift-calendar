@@ -1,7 +1,7 @@
 # GitHubにファイルをプッシュ
 
 ## 🔐 トークン情報
-Personal Access Token: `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`
+Personal Access Token: `ghp_[YOUR_TOKEN_HERE]`
 （これは安全に保存されています）
 
 ## 🚀 次のステップ
@@ -22,14 +22,14 @@ git push -u origin main
 
 認証が求められたら：
 - **Username**: `kanjinagahisa`
-- **Password**: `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`
+- **Password**: `[YOUR_TOKEN]`
 
 ### 方法2: URLにトークンを直接埋め込む
 
 ```bash
 cd "/Users/kanji/Downloads/melyシフトカレンダー means システム"
 
-git remote set-url origin https://kanjinagahisa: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@github.com/kanjinagahisa/mely-shift-calendar.git
+git remote set-url origin https://kanjinagahisa:[YOUR_TOKEN]@github.com/kanjinagahisa/mely-shift-calendar.git
 
 git push -u origin main
 ```
