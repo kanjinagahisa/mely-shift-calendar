@@ -1,0 +1,12 @@
+# 以下のコマンドをターミナルで実行してください
+
+# 1. ディレクトリに移動
+cd "/Users/kanji/Downloads/melyシフトカレンダー反映システム"
+
+# 2. GitHubリポジトリを作成した後、以下のコマンドを実行
+#    （YOUR_USERNAMEをあなたのGitHubユーザー名に置き換えてください）
+
+git remote add origin https://github.com/YOUR_USERNAME/mely-shift-calendar.git
+
+git push -u origin main
+
