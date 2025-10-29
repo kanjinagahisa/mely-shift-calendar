@@ -32,5 +32,10 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
+next-envöv.d.ts
 
+# Documentation files (keep only essential ones)
+!README.md
+!SMARTPHONE_GUIDE.md
+!USAGE.md
+!DEPLOY.md
